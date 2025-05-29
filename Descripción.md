@@ -4,6 +4,7 @@ En este proyecto se busca modificar el juego Chimp, desarrollado en python con l
 El objetivo de este proyecto es modificar el juego existente para que tenga una resolución de 800x600 pixeles, tenga un objeto de animación diferente y cambien los sonidos de golpe y de fallo
 ### Herramientas
 Se usará Python, y las librerías: 
+* os
 * pygame
 * libsdl2-ttf-2.0-0
 * libsdl2-mixer-2.0-0
