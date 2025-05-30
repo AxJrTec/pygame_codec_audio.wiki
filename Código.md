@@ -42,7 +42,7 @@ def load_sound(name):
 
     return sound
 ```
-Crea una función que sigue al cursor del mouse mostrando la imagen "fist.bmp" en lugar del cursor y obtiene su posición periódicamente . Tiene otras 2 funciones que detectan un golpe (`punch`) o un fallo (`unpunch`) estableciendo el atributo `punching` como falso . La animación del puño cambia al golpear.
+La clase Fist representa un puño que sigue al mouse y puede golpear objetos en pantalla. Su constructor __init__ carga la imagen del puño (fist.bmp) y establece su posición relativa al cursor usando un desplazamiento (fist_offset). También inicializa una bandera (punching) para saber si está en medio de un golpe.
 ```python3
 
 # classes for our game objects
@@ -53,8 +53,8 @@ class Fist(pg.sprite.Sprite):
         pg.sprite.Sprite.__init__(self)  # call Sprite initializer
         self.image, self.rect = load_image("fist.bmp", -1)
         self.fist_offset = (-235, -80)
-        self.punching = False
-
+        self.punching = ```
+La función update se encarga de mover el puño a la posición actual del mouse, aplicando el desplazamiento para que no se dibuje exactamente encima del cursor. Si el puño está golpeando (punching es True), se mueve un poco más para simular el efecto del golpe.
     def update(self):
         """move the fist based on the mouse position"""
         pos = pg.mouse.get_pos()
