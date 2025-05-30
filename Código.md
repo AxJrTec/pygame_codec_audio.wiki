@@ -53,23 +53,29 @@ class Fist(pg.sprite.Sprite):
         pg.sprite.Sprite.__init__(self)  # call Sprite initializer
         self.image, self.rect = load_image("fist.bmp", -1)
         self.fist_offset = (-235, -80)
-        self.punching = ```
+        self.punching = 
+```
 La función update se encarga de mover el puño a la posición actual del mouse, aplicando el desplazamiento para que no se dibuje exactamente encima del cursor. Si el puño está golpeando (punching es True), se mueve un poco más para simular el efecto del golpe.
-    def update(self):
+```python3
+  def update(self):
         """move the fist based on the mouse position"""
         pos = pg.mouse.get_pos()
         self.rect.topleft = pos
         self.rect.move_ip(self.fist_offset)
         if self.punching:
             self.rect.move_ip(15, 25)
-
+```
+La función punch intenta realizar un golpe sobre un objetivo (target). Si el puño no estaba golpeando antes, activa la bandera punching y crea una caja de colisión ligeramente más pequeña (hitbox) con inflate. Luego verifica si esta hitbox colisiona con el rectángulo del objetivo y devuelve True si hay colisión.
+```python3
     def punch(self, target):
         """returns true if the fist collides with the target"""
         if not self.punching:
             self.punching = True
             hitbox = self.rect.inflate(-5, -5)
             return hitbox.colliderect(target.rect)
-
+```
+Finalmente, la función unpunch simplemente desactiva el estado de golpeo, permitiendo que el puño vuelva a su posición original y esté listo para golpear de nuevo.
+```python3
     def unpunch(self):
         """called to pull the fist back"""
         self.punching = False
