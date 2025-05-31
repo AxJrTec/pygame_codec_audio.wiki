@@ -1,0 +1,3 @@
+## Conclusiones
+
+La modificación del juego original fue exitosa, cambiando la resolución a 800x600 píxeles, cambiar el objeto animado por una jirafa y actualizar los efectos de sonido a unos nuevos. El uso de Pygame en la Raspberry Pi permitió un desarrollo mas sencillo y una ejecución eficiente, mostrando que pygame es adecuada para proyectos de animación y juegos sencillos. La correcta selección de recursos, tanto imágenes como sonidos, fue muy importante para mantener un buen rendimiento y una experiencia de usuario buena.
