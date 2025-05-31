@@ -11,3 +11,5 @@
 
 - **Interacción**  
   El puño sigue el cursor, detecta correctamente los clics sobre la jirafa y reproduce el efecto adecuado.
+### Evidencia de funcionamiento
+https://drive.google.com/file/d/1HVsZq76V6DCOwEmraKsmirz1RjVicmyu/view?usp=sharing
